@@ -1,0 +1,128 @@
+.adopt-section-modern {
+  padding: 60px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: "Varela Round", sans-serif;
+}
+
+.adopt-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.adopt-hero-content {
+  flex: 1;
+}
+
+.adopt-title {
+  font-size: 3.5rem;
+  color: var(--orange);
+  margin-bottom: 20px;
+  font-family: 'Preahvihear', sans-serif;
+  line-height: 1.2;
+}
+
+.adopt-subtitle {
+  font-size: 1.2rem;
+  color: var(--darkGrey);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.modern-btn {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  background: linear-gradient(135deg, var(--orange) 0%, var(--hoverorange) 100%);
+  box-shadow: 0 4px 15px rgba(254, 160, 52, 0.4);
+  transform: translateY(0);
+  transition: all 0.3s ease;
+  border: none;
+  color: white;
+  font-weight: bold;
+}
+
+.modern-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(254, 160, 52, 0.6);
+  cursor: pointer;
+}
+
+.adopt-hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.adopt-hero-image img {
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transition: transform 0.5s ease;
+}
+
+.adopt-hero-image img:hover {
+  transform: scale(1.03);
+}
+
+.adopt-details-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.adopt-card {
+  flex: 1;
+  min-width: 250px;
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: all 0.4s ease;
+  border-top: 5px solid var(--orange);
+}
+
+.adopt-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(254, 160, 52, 0.2);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.adopt-card h3 {
+  color: var(--darkGrey);
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.adopt-card ul, .adopt-card ol {
+  padding-left: 20px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.adopt-card p {
+  color: #555;
+  line-height: 1.8;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .adopt-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .adopt-title {
+    font-size: 2.2rem;
+  }
+}

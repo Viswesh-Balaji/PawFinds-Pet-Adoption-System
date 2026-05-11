@@ -1,0 +1,231 @@
+.pets-page-wrapper {
+  background-color: #fcfaf8;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+.pets-hero-section {
+  background: linear-gradient(135deg, var(--orange) 0%, var(--hoverorange) 100%);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 40px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 4px 15px rgba(254, 160, 52, 0.3);
+}
+
+.pets-hero-section h1 {
+  font-family: 'Preahvihear', sans-serif;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.pets-hero-section p {
+  font-family: 'Oxygen', sans-serif;
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+.pets-content-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.pets-filter-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.pets-filter-container label {
+  font-family: 'Oxygen', sans-serif;
+  font-weight: bold;
+  color: var(--darkGrey);
+}
+
+.pets-filter-select {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: 2px solid rgba(254, 160, 52, 0.3);
+  font-family: 'Oxygen', sans-serif;
+  font-size: 16px;
+  color: var(--darkGrey);
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.pets-filter-select:focus, .pets-filter-select:hover {
+  border-color: var(--orange);
+  box-shadow: 0 0 10px rgba(254, 160, 52, 0.2);
+}
+
+.modern-pet-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.loading-spinner {
+  font-family: 'Oxygen', sans-serif;
+  font-size: 20px;
+  color: var(--orange);
+  text-align: center;
+  padding: 50px;
+  width: 100%;
+}
+
+.no-pets-message {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.no-pets-message h2 {
+  color: var(--orange);
+  font-family: 'Preahvihear', sans-serif;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.no-pets-message p {
+  color: var(--darkGrey);
+  font-family: 'Oxygen', sans-serif;
+  font-size: 18px;
+}
+
+.modern-pet-card {
+  display: flex;
+  flex-direction: column;
+  margin: 15px;
+  background-color: var(--white);
+  border-radius: 16px;
+  width: 310px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  border: 1px solid rgba(254, 160, 52, 0.2);
+}
+
+.modern-pet-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(254, 160, 52, 0.2);
+}
+
+.modern-pet-card-pic {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+}
+
+.modern-pet-card-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.modern-pet-card:hover .modern-pet-card-pic img {
+  transform: scale(1.05);
+}
+
+.modern-pet-card-details {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modern-pet-card-details h2 {
+  font-family: 'Preahvihear', sans-serif;
+  color: var(--darkGrey);
+  font-size: 24px;
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+.pet-badges {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.pet-badge {
+  background-color: rgba(254, 160, 52, 0.1);
+  color: var(--hoverorange);
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: 'Oxygen', sans-serif;
+}
+
+.pet-badge-age {
+  background-color: rgba(31, 33, 48, 0.05);
+  color: var(--darkGrey);
+}
+
+.pet-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #666;
+  font-size: 14px;
+  font-family: 'Oxygen', sans-serif;
+}
+
+.pet-time {
+  font-size: 12px;
+  color: #999;
+  font-family: 'Oxygen', sans-serif;
+  margin-top: 5px;
+  text-align: right;
+}
+
+.modern-show-interest-btn {
+  padding: 0 20px 20px 20px;
+}
+
+.modern-show-interest-btn button {
+  width: 100%;
+  font-family: "Oxygen", sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 25px;
+  border: none;
+  padding: 12px 0;
+  color: var(--white);
+  background-color: var(--orange);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 10px rgba(254, 160, 52, 0.3);
+}
+
+.modern-show-interest-btn button:hover {
+  background-color: var(--hoverorange);
+  box-shadow: 0 6px 15px rgba(254, 160, 52, 0.5);
+  transform: translateY(-2px);
+}
+
+.modern-show-interest-btn button i {
+  font-size: 16px;
+}

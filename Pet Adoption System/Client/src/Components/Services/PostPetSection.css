@@ -1,0 +1,226 @@
+.post-pet-section-modern {
+  padding: 60px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: "Varela Round", sans-serif;
+}
+
+.post-pet-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.post-pet-hero-content {
+  flex: 1;
+}
+
+.post-pet-title {
+  font-size: 3rem;
+  color: var(--orange);
+  margin-bottom: 20px;
+  font-family: 'Preahvihear', sans-serif;
+  line-height: 1.2;
+}
+
+.post-pet-subtitle {
+  font-size: 1.2rem;
+  color: var(--darkGrey);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.post-pet-hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.post-pet-hero-image img {
+  max-width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transition: transform 0.5s ease;
+}
+
+.post-pet-hero-image img:hover {
+  transform: scale(1.03);
+}
+
+.post-pet-form-container {
+  background: #ffffff;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  max-width: 800px;
+  margin: 0 auto;
+  border-top: 5px solid var(--orange);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.input-box-modern {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-box-modern.full-width {
+  grid-column: 1 / -1;
+}
+
+.input-box-modern label {
+  font-weight: bold;
+  color: var(--darkGrey);
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.input-box-modern input[type="text"],
+.input-box-modern input[type="email"],
+.input-box-modern input[type="tel"],
+.input-box-modern select,
+.input-box-modern textarea {
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: "Varela Round", sans-serif;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+}
+
+.input-box-modern input:focus,
+.input-box-modern select:focus,
+.input-box-modern textarea:focus {
+  outline: none;
+  border-color: var(--orange);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(254, 160, 52, 0.2);
+}
+
+.input-box-modern textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.file-input-label-modern {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 15px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-input-label-modern:hover {
+  border-color: var(--orange);
+  background: rgba(254, 160, 52, 0.05);
+}
+
+.file-input-modern {
+  display: none;
+}
+
+.section-title {
+  color: var(--orange);
+  font-size: 1.4rem;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.submit-btn-modern {
+  display: block;
+  width: 100%;
+  margin-top: 40px;
+  padding: 15px;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  background: linear-gradient(135deg, var(--orange) 0%, var(--hoverorange) 100%);
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(254, 160, 52, 0.4);
+  transition: all 0.3s ease;
+}
+
+.submit-btn-modern:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(254, 160, 52, 0.6);
+}
+
+.submit-btn-modern:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.error-message {
+  color: #e74c3c;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.popup-modern {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  z-index: 1000;
+  text-align: center;
+}
+
+.popup-modern h4 {
+  font-size: 1.3rem;
+  color: var(--darkGrey);
+  margin-bottom: 25px;
+}
+
+.close-btn-modern {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.close-btn-modern:hover {
+  background: #c0392b;
+}
+
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
+
+@media (max-width: 768px) {
+  .post-pet-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

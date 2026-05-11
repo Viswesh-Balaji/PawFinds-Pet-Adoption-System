@@ -1,0 +1,219 @@
+.login-page-wrapper {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #fbc256 0%, #ffffff 50%, #9d60f2 100%);
+}
+
+.login-creative-card {
+  width: min(1100px, 100%);
+  display: flex;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.login-creative-left {
+  flex: 0 0 45%;
+  padding: 40px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(251,194,86,0.35), transparent 55%),
+    radial-gradient(circle at 80% 0%, rgba(157,96,242,0.28), transparent 50%),
+    #f9fafb;
+}
+
+.login-hero-title {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1f2130;
+  margin-bottom: 10px;
+}
+
+.login-hero-sub {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.login-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.login-badge {
+  background: #1f2130;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.login-bullets {
+  margin: 0;
+  padding-left: 18px;
+  color: #333;
+}
+
+.login-creative-right {
+  flex: 1;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  margin: 0 0 18px 0;
+}
+
+.login-footer-note {
+  margin-top: 12px;
+  color: #666;
+  font-size: 14px;
+}
+
+.login-footer-note a {
+  color: #9d60f2;
+  text-decoration: none;
+}
+
+.login-footer-note a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .login-creative-card { flex-direction: column; }
+  .login-creative-left { flex: 0 0 auto; }
+}
+
+.login-container { } 
+
+.login-container { margin: 0; padding: 0; }
+
+.login-container h2 {text-align: center;
+  margin-bottom: 20px;}
+
+.login-container {max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.login-container h2 { }
+
+.login-container h2 { text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-container .form-group { }
+
+.form-group { } 
+
+.form-group label { display: block; margin-bottom: 5px; }
+
+.form-group input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 3px; }
+
+.error { color: red; margin-bottom: 10px; }
+
+button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+
+button:hover { background-color: #0056b3; }
+
+.error { color: red; margin-bottom: 10px; } 
+
+.login-container h2 { text-align: center; margin-bottom: 20px; }
+
+.form-group { margin-bottom: 15px; }
+
+.form-group label { display: block; margin-bottom: 5px; }
+
+.form-group input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 3px; }
+
+.error { color: red; margin-bottom: 10px; }
+
+button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+
+button:hover { background-color: #0056b3; }
+
+.error { color: red; margin-bottom: 10px; }
+
+
+.login-container h2 { text-align: center; margin-bottom: 20px; }
+
+.form-group { margin-bottom: 15px; }
+
+.form-group label { display: block; margin-bottom: 5px; }
+
+.form-group input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 3px; }
+
+.error { color: red; margin-bottom: 10px; }
+
+button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 3px; cursor: pointer; }
+
+button:hover { background-color: #0056b3; }
+
+.error { color: red; margin-bottom: 10px; }
+
+
+/* legacy */
+
+.login-container { 
+
+
+
+
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
